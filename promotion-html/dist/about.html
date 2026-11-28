@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="了解 CS03 四格智能储存系统的项目理念、系统架构、实施进展与常见问题。">
+  <title>关于项目 — 四格</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="主导航">
+      <a class="brand" href="index.html#home" aria-label="四格，回到首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>四格</span><span class="brand-sub">FOUR SPACES</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="index.html#idea">设计理念</a><a href="index.html#spaces">四种空间</a><a href="index.html#intelligence">智能体验</a><a href="about.html" aria-current="page">关于项目</a><a class="nav-cta" href="index.html#spaces">探索四格 <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="project section-pad" id="project" aria-labelledby="project-title"><div class="wrap"><a class="text-link project-back" href="index.html"><span aria-hidden="true">‹</span> 返回首页</a><div class="project-intro reveal"><p class="eyebrow muted">CS03 · 从一个想法，到一套系统</p><h1 id="project-title">让空间与信息，<br>彼此相连。</h1><p>以四个柜格为起点，探索传感器、嵌入式控制与网页之间的协作。<br>既关注使用体验，也认真对待每一个状态背后的依据。</p></div><div class="project-details" id="technical"><details open><summary><span><small>01</small>它是如何连接的？</span><span class="detail-plus" aria-hidden="true"></span></summary><div class="detail-content"><div class="architecture" aria-label="浏览器连接独立后端与数据库，后端连接 ESP32，ESP32 连接柜格传感器与执行器"><div><span>界面</span><strong>浏览器</strong><small>查看与操作</small></div><b aria-hidden="true">↔</b><div><span>数据</span><strong>后端与数据库</strong><small>记录与业务判断</small></div><b aria-hidden="true">↔</b><div><span>控制</span><strong>ESP32</strong><small>采集与本地执行</small></div><b aria-hidden="true">↔</b><div><span>实物</span><strong>四个柜格</strong><small>门磁、模拟锁、测温</small></div></div><p>网页经由独立后端获取信息与发出请求。ESP32 负责传感器采集和本地执行，存放记录由后端管理。</p></div></details><details><summary><span><small>02</small>项目目前进行到哪一步？</span><span class="detail-plus" aria-hidden="true"></span></summary><div class="detail-content"><ul class="progress-list"><li><span class="progress-status done">已形成</span><div><strong>需求与总体设计</strong><p>四柜格范围、状态区分、存取流程及硬件方案已写入设计文档。</p></div></li><li><span class="progress-status current">本页展示</span><div><strong>产品概念与交互说明</strong><p>以概念图、界面示意和温控交互介绍方案，不作为硬件性能证据。</p></div></li><li><span class="progress-status pending">待实施验证</span><div><strong>设备、后端与管理平台联调</strong><p>当前资料尚未提供完整实施与实测记录，后续按实际验证结果更新。</p></div></li></ul></div></details><details><summary><span><small>03</small>温控中柜可以冷藏物品吗？</span><span class="detail-plus" aria-hidden="true"></span></summary><div class="detail-content"><p>当前方案不具备实际冷藏能力。C01 设计使用温度探头采集真实温度，通过 LED 或可选风扇展示制冷请求；演示温度与实测温度分别标注。页面上的滑块仅用于说明温控逻辑。</p></div></details><details><summary><span><small>04</small>柜格有多大，能放什么？</span><span class="detail-plus" aria-hidden="true"></span></summary><div class="detail-content"><p>目前确定小、中、大三种尺寸类别，共四个独立柜格，其中 C01 为温控中柜。具体内尺寸、承载能力与可容纳物品需在结构设计和实物验证后确认。页面图片为概念示意，不代表最终比例或容量。</p></div></details></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p class="footer-note">本页为 CS03 四柜格智能储存系统的设计展示。产品图为概念示意，管理界面为静态示意，温控交互为浏览器模拟。功能与尺寸以最终实施和验证结果为准。</p><div class="footer-bottom"><a class="brand footer-brand" href="index.html#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>四格</span></a><span>四个空间，一个有序的日常。</span><a href="about.html">项目说明 <span aria-hidden="true">↗</span></a></div></div></footer>
+</body>
+</html>
